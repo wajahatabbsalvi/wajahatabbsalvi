@@ -6,19 +6,9 @@
     "longest_streak": 3,
     "best_day": "2026-09-24",
     "best_day_count": 21,
-    "last_updated": "2026-11-30T19:12:04.675961Z"
+    "last_updated": "2026-12-02T02:28:16.495814Z"
   },
   "days": [
-    {
-      "date": "2025-12-01",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-02",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-03",
       "count": 0,
@@ -1831,6 +1821,16 @@
     },
     {
       "date": "2026-11-30",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-01",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-02",
       "count": 0,
       "level": 0
     }
